@@ -22,3 +22,32 @@ print(aqi_hour)
 aqi_hour = aqi.get_hour_aqi()
 print(aqi_hour)
 ```
+
+2. 数字货币数据接口
+
+```python
+# 获取数字货币的信息
+# 从这里可以获取到数字货币的symbol，比如比特币BTC，以太币ETH
+data, msg = coin.get_coin_list()
+
+# 获取数字货币行情快照
+# 参数：目标币，支付币
+snap, df, msg = coin.get_coin_snapshot('BTC', 'USD')
+
+# 获取数字货币的实时行情
+# 参数：目标币，支付币，交易所（支付币可以是多个，结果返回多个）
+data, msg = coin.get_coin_price('BTC', 'USD,EUR', 'Bitfinex')
+
+# 获取分钟线，小时线，日线
+# 参数：目标币，支付币，交易所
+df, msg = coin.get_his_min('BTC', 'USD', 'Bitfinex')
+df, msg = coin.get_his_hour('BTC', 'USD', 'Bitfinex')
+df, msg = coin.get_his_day('BTC', 'USD', 'Bitfinex')
+```
+
+3. 沪港通每日北向的持股情况
+```python
+# 获取陆港通 北向 持股 情况
+# 参数：市场SH/SZ，日期YYYY-MM-DD
+df = hkex.get_lgt_share(market = 'SH', date = '2018-05-28')
+```
