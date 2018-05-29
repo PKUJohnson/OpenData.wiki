@@ -1,4 +1,4 @@
-Welcome to the OpenData wiki!
+欢迎使用开源数据工具OpenDataTools.
 
 当前支持的API：
 
