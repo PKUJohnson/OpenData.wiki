@@ -55,3 +55,29 @@ from opendatatools import hkex
 # 参数：市场SH/SZ，日期YYYY-MM-DD
 df = hkex.get_lgt_share(market = 'SH', date = '2018-05-28')
 ```
+
+4. A股交易所数据
+from opendatatools import stock
+
+```python
+# 获取指数列表，market=SH/SZ/CSI
+index_list = stock.get_index_list('CSI')
+print(index_list)
+
+# 获取指数成份股数据
+stock_list = stock.get_index_component('000050.SH')
+print(stock_list)
+
+# 获取指数成份股数据
+stock_list = stock.get_index_component('399300.SZ')
+print(stock_list)
+
+# 获取指数成份股数据
+stock_list = stock.get_index_component('000300.CSI')
+print(stock_list)
+
+# 获取融资融券市场信息
+df_total, df_detail = stock.get_rzrq_info(market = 'SZ', date = '20180529')
+print(df_total)
+print(df_detail)
+```
