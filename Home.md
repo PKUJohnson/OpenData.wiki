@@ -26,6 +26,8 @@ print(aqi_hour)
 2. 数字货币数据接口
 
 ```python
+from opendatatools import coin
+
 # 获取数字货币的信息
 # 从这里可以获取到数字货币的symbol，比如比特币BTC，以太币ETH
 data, msg = coin.get_coin_list()
@@ -47,6 +49,8 @@ df, msg = coin.get_his_day('BTC', 'USD', 'Bitfinex')
 
 3. 沪港通每日北向的持股情况
 ```python
+from opendatatools import hkex
+
 # 获取陆港通 北向 持股 情况
 # 参数：市场SH/SZ，日期YYYY-MM-DD
 df = hkex.get_lgt_share(market = 'SH', date = '2018-05-28')
