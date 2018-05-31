@@ -81,3 +81,38 @@ df_total, df_detail = stock.get_rzrq_info(market = 'SZ', date = '20180529')
 print(df_total)
 print(df_detail)
 ```
+
+5. 人民币汇率数据
+
+```python
+from opendatatools import fx
+
+# 人民币汇率中间价历史数据
+df,msg = fx.get_hist_cny_cpr()
+print(df)
+
+# shibor历史数据
+df, msg = fx.get_his_shibor()
+print(df)
+
+# shibor实时数据
+df = fx.get_realtime_shibor()
+print(df)
+
+# 人民币汇率最新数据
+df = fx.get_cny_spot_price()
+print(df)
+```
+
+6. 期货交易排名数据
+
+```python
+from opendatatools import futures
+
+# 支持国内四大期货交易所的交易排名数据
+markets = ['SHF', 'CZC', 'DCE', 'CFE']
+for market in markets:
+    df, msg = futures.get_trade_rank(market, date='2018-05-30')
+    print(df)
+
+```
