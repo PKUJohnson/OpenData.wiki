@@ -116,3 +116,28 @@ for market in markets:
     print(df)
 
 ```
+
+7. 宏观经济指标数据
+
+```python
+from opendatatools import economy
+
+df, msg = economy.get_gdp_y()
+df, msg = economy.get_gdp()
+df, msg = economy.get_cpi()
+df, msg = economy.get_ppi()
+df, msg = economy.get_pmi()
+
+有一大拨统计指标，还可以获取省级别的数据
+```
+
+8. 获取链家网站上的二手房销售信息
+
+```python
+from opendatatools import realestate
+
+df = realestate.get_rsf_list_lianjia('北京市', max_page_no = 10)
+print(df)
+df = realestate.get_esf_list_by_distinct_lianjia('北京市', '海淀', max_page_no = 3)
+```
+
