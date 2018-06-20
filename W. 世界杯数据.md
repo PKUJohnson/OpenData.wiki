@@ -2,7 +2,7 @@ OpenDataTools通过worldcup接口，支持对世界杯比赛结果数据的获�
 
 数据来源：kaggle
 
-## 导入fund接口
+## 导入worldcup接口
 ```python
 from opendatatools import worldcup
 ```
