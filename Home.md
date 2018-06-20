@@ -22,6 +22,7 @@
 
 ## Release Notes
 
++ 2018-06-20 : 0.3.6 fix some bug for realestate Interface
 + 2018-06-20 : 0.3.5 add worldcup Interface（增加世界杯数据接口）
 + 2018-06-19 : 0.3.0 add fund Interface（增加开放式基金接口）
 + 2018-06-04 : 0.2.0 add real estate Interface（支持查询lianjia.com网站上的二手房销售信息（支持北京上海））
