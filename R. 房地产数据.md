@@ -4,7 +4,7 @@ OpenDataTools通过realestate接口，支持对链家网二手房数据的获取
 
 ## 导入realestate接口
 ```python
-from opendatatools import coin
+from opendatatools import realestate
 ```
 
 ## 基本数据规范
