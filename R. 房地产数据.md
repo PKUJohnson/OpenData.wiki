@@ -45,7 +45,8 @@ def draw_price(city_list, title):
     axis_y = df['price']
 
     bar = Bar(title, width=600, height=600)
-    bar.add("房价", axis_x, axis_y, is_convert=True, is_label_show=True, bar_category_gap='50%', label_pos='right')
+    bar.add("房价", axis_x, axis_y, is_convert=True, is_label_show=True, 
+					bar_category_gap='50%', label_pos='right')
     return bar
 
 # 一线城市房价比拼
