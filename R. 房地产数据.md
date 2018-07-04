@@ -15,42 +15,48 @@ city_list = realestate.get_city_list()
 print(city_list)
 ```
 
-dict_keys(['北京市', '上海市'])
-
-2. 获取区域列表
-```python
-district_list = realestate.get_district_list()
-print(district_list)
-```
-
-dict_keys(['东城', '西城', '朝阳', '海淀', '丰台', '石景山', '通州', '昌平', '大兴', '亦庄', '顺义', '房山', '门头沟', '平谷', '怀柔', '密云', '延庆', '浦东', '闵行', '宝山', '徐汇', '普陀', '杨浦', '长宁', '松江', '嘉定', '黄浦', '静安', '闸北', '虹口', '青浦', '奉贤', '金山', '崇明'])
-
 ## 详细接口
 
-1. 获取二手房信息
+1. 获取城市最新房价信息
 ```python
-df = realestate.get_esf_list_lianjia('北京市', max_page_no = 100)
-df.head(10)
+df = realestate.realestate.get_real_house_price('北京')
+df
 ```
 
-![](https://raw.githubusercontent.com/wiki/PKUJohnson/OpenData/images/realestate.get_esf_list_lianjia.png)
+![](https://raw.githubusercontent.com/wiki/PKUJohnson/OpenData/images/realestate.get_real_house_price.png)
 
-2. 获取某个区域的二手房信息
+2. 一线城市房价大比拼
 ```python
-df = realestate.get_esf_list_by_distinct_lianjia('北京市', '海淀', max_page_no = 3)
-df.head(10)
-```
+import pandas as pd
+from pyecharts import Bar
 
-![](https://raw.githubusercontent.com/wiki/PKUJohnson/OpenData/images/realestate.get_esf_list_by_distinct_lianjia.png)
+def draw_price(city_list, title):
+    df_list = []
+    for city in city_list:
+        df, msg = realestate.get_real_house_price(city)
+        if df is not None:
+            df_list.append(df)
+    
+    df = pd.concat(df_list)
+    df = df[df['date'] == '201807']
+    df.sort_values('price', inplace=True, ascending=True)
+    
+    axis_x = df['city']
+    axis_y = df['price']
 
-3. 例子看看浦东最贵的房子在哪里
-```python
-df = realestate.get_esf_list_by_distinct_lianjia('上海市', '浦东', max_page_no = 100)
-df['unit_price'] = df['unit_price'].apply(lambda x : float(x.replace('单价', '').replace('元/平米', '')))
-df.sort_values('unit_price', ascending=False, inplace=True)
-df = df[df['unit_price'] >= 100000]
-df.head(10)
+    bar = Bar(title, width=600, height=600)
+    bar.add("房价", axis_x, axis_y, is_convert=True, is_label_show=True, bar_category_gap='50%', label_pos='right')
+    return bar
+
+# 一线城市房价比拼
+draw_price(['北京', '上海', '广州', '深圳'], "一线城市房价大比拼")
+
+# 新一线城市房价比拼
+draw_price(['成都', '杭州', '重庆', '武汉', '苏州', '西安', '天津', '南京', '郑州', '长沙', '沈阳', '青岛', '宁波', '东莞', '无锡'],
+           '新一线城市房价比拼')	
 ```
 
 ![](https://raw.githubusercontent.com/wiki/PKUJohnson/OpenData/images/realestate.example1.png)
+
+![](https://raw.githubusercontent.com/wiki/PKUJohnson/OpenData/images/realestate.example2.png)
 
