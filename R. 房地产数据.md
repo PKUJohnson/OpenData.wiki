@@ -1,6 +1,6 @@
-OpenDataTools通过realestate接口，支持对链家网二手房数据的获取，要求版本0.3.5以上。
+OpenDataTools通过realestate接口，支持对二手房数据的获取，要求版本0.4.7以上。
 
-数据来源：链家网，北京和上海站
+数据来源：安居客
 
 ## 导入realestate接口
 ```python
