@@ -19,7 +19,7 @@ print(city_list)
 
 1. 获取城市最新房价信息
 ```python
-df = realestate.realestate.get_real_house_price('北京')
+df = realestate.get_real_house_price('北京')
 df
 ```
 
