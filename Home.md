@@ -4,9 +4,7 @@
 
 ![](https://github.com/PKUJohnson/OpenData/blob/master/image/logo.png)
 
-## 数据接口范围
-
-### 基本金融数据
+## 基本金融数据
 
 ### 股票数据（stock）
 
@@ -55,7 +53,7 @@
 |get_fund_nav|根据基金代码获取基金历史净值|东方财富|无|
 |get_fund_list|获取全部的基金列表|东方财富|无|
 
-+ 沪深港通数据（hsgt）
+### 沪深港通数据（hsgt）
 
 |函数|作用|来源|备注|
 |------|------|------|------|
@@ -65,7 +63,7 @@
 |get_his_tradestat|沪港通历史交易和资金统计|东方财富|无|
 |get_ah_compare|实时A/H 比价|东方财富|无|
 
-+ 宏观经济数据（economy）
+### 宏观经济数据（economy）
 
 |函数|作用|来源|备注|
 |------|------|------|------|
@@ -90,7 +88,7 @@
 |get_retail_sales|社会零售总额|国家统计局|无|
 |get_house_price_index|70个大中城市房价指数|国家统计局|无|
 
-+ 美股数据
+### 美股数据
 
 |函数|作用|来源|备注|
 |------|------|------|------|
@@ -99,9 +97,9 @@
 |get_dividend|获取分红信息|yahoo finance|无|
 |get_split|获取拆股信息|yahoo finance|无|
 
-### 另类数据
+## 另类数据
 
-+ 空气质量数据（aqi）
+### 空气质量数据（aqi）
 
 |函数|作用|来源|备注|
 |------|------|------|------|
@@ -110,7 +108,7 @@
 |get_hour_aqi_onecity|获取单个城市某日的AQI小时数据|环保部|无|
 |get_hour_aqi|获取实时AQI小时数据|环保部|无|
 
-+ 数字货币数据（coin）
+### 数字货币数据（coin）
 
 |函数|作用|来源|备注|
 |------|------|------|------|
@@ -120,7 +118,7 @@
 |get_his_hour|获取小时线|cryptocompare|无|
 |get_his_day|获取日线|cryptocompare|无|
 
-+ 院线票房数据（movie）
+### 院线票房数据（movie）
 
 |函数|作用|来源|备注|
 |------|------|------|------|
@@ -130,19 +128,19 @@
 |get_monthly_boxoffice|获取月度票房|www.cbooo.cn|无|
 |get_yearly_boxoffice|获取年度票房数据|www.cbooo.cn|无|
 
-+ 二手房数据（realestate）
+### 二手房数据（realestate）
 
 |函数|作用|来源|备注|
 |------|------|------|------|
 |get_real_house_price|获取城市最新房价信息|安居客|无|
 
-+ 黑色商品现货数据（spot）
+### 黑色商品现货数据（spot）
 
 |函数|作用|来源|备注|
 |------|------|------|------|
 |get_commodity_spot_indicator|获取现货指标|96369.net|无|
 |get_commodity_spot_indicator_data|获取现货数据|96369.net|无|
 
-+ 世界杯数据（worldcup）
+### 世界杯数据（worldcup）
 
 ***请从右侧菜单选择您感兴趣的内容***
