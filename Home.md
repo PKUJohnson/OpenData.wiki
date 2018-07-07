@@ -56,15 +56,93 @@
 |get_fund_list|获取全部的基金列表|东方财富|无|
 
 + 沪深港通数据（hsgt）
+
+|函数|作用|来源|备注|
+|------|------|------|------|
+|get_lgt_share|获取陆港通 北向 持股 情况|港交所|无|
+|get_realtime_moneyflow|沪港通实时资金流向|东方财富|无|
+|get_hist_moneyflow|沪港通历史资金流向|东方财富|无|
+|get_his_tradestat|沪港通历史交易和资金统计|东方财富|无|
+|get_ah_compare|实时A/H 比价|东方财富|无|
+
 + 宏观经济数据（economy）
+
+|函数|作用|来源|备注|
+|------|------|------|------|
+|get_gdp_y|年度GDP数据|国家统计局|无|
+|get_population_size_y|年度人口数据|国家统计局|无|
+|get_population_structure_y|年度人口结构数据|国家统计局|无|
+|get_gdp|季度GDP数据|国家统计局|无|
+|get_gdp_q2q|季度GDP环比|国家统计局|无|
+|get_region_gdp|地区GDP数据|国家统计局|无|
+|get_cpi|CPI月度数据（同比）|国家统计局|无|
+|get_ppi|月度PPI数据（同比）|国家统计局|无|
+|get_manufacturing_pmi|月度PMI数据（制造业）|国家统计局|无|
+|get_non_manufacturing_pmi|月度PMI数据（非制造业）|国家统计局|无|
+|get_pmi|月度PMI数据（综合PMI）|国家统计局|无|
+|get_import_export|月度进出口数据|国家统计局|无|
+|get_fdi|月度FDI数据|国家统计局|无|
+|get_fiscal_revenue|月度财政收入|国家统计局|无|
+|get_fiscal_expend|月度财政支出|国家统计局|无|
+|get_M0_M1_M2|货币发行量|国家统计局|无|
+|get_fixed_asset_investment|固定资产投资数据|国家统计局|无|
+|get_realestate_investment|房地产开发投资|国家统计局|无|
+|get_retail_sales|社会零售总额|国家统计局|无|
+|get_house_price_index|70个大中城市房价指数|国家统计局|无|
+
 + 美股数据
 
+|函数|作用|来源|备注|
+|------|------|------|------|
+|get_symbols|获取标的列表|NASDAQ|无|
+|get_daily|获取历史日线数据|yahoo finance|无|
+|get_dividend|获取分红信息|yahoo finance|无|
+|get_split|获取拆股信息|yahoo finance|无|
+
 ### 另类数据
+
 + 空气质量数据（aqi）
+
+|函数|作用|来源|备注|
+|------|------|------|------|
+|get_daily_aqi|获取某日全国各大城市的AQI数据|环保部|无|
+|get_daily_aqi_onecity|获取单个城市的AQI历史数据|环保部|无|
+|get_hour_aqi_onecity|获取单个城市某日的AQI小时数据|环保部|无|
+|get_hour_aqi|获取实时AQI小时数据|环保部|无|
+
 + 数字货币数据（coin）
+
+|函数|作用|来源|备注|
+|------|------|------|------|
+|get_coin_list|获取数字货币的信息|cryptocompare|无|
+|get_coin_price|获取数字货币的实时行情|cryptocompare|无|
+|get_his_min|获取分钟线|cryptocompare|无|
+|get_his_hour|获取小时线|cryptocompare|无|
+|get_his_day|获取日线|cryptocompare|无|
+
 + 院线票房数据（movie）
-+ 链家网二手房数据（realestate）
+
+|函数|作用|来源|备注|
+|------|------|------|------|
+|get_boxoffice_rank|获取票房排名|www.cbooo.cn|无|
+|get_realtime_boxoffice|获取实时票房|www.cbooo.cn|无|
+|get_recent_boxoffice|获取最近7日的票房|www.cbooo.cn|无|
+|get_monthly_boxoffice|获取月度票房|www.cbooo.cn|无|
+|get_yearly_boxoffice|获取年度票房数据|www.cbooo.cn|无|
+
++ 二手房数据（realestate）
+
+|函数|作用|来源|备注|
+|------|------|------|------|
+|get_real_house_price|获取城市最新房价信息|安居客|无|
+
 + 黑色商品现货数据（spot）
+
+|函数|作用|来源|备注|
+|------|------|------|------|
+|get_commodity_spot_indicator|获取现货指标|96369.net|无|
+|get_commodity_spot_indicator_data|获取现货数据|96369.net|无|
+
 + 世界杯数据（worldcup）
 
 ***请从右侧菜单选择您感兴趣的内容***
