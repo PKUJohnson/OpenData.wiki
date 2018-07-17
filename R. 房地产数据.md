@@ -1,6 +1,6 @@
-OpenDataTools通过realestate接口，支持对二手房数据的获取，要求版本0.4.7以上。
+OpenDataTools通过realestate接口，支持对二手房数据的获取，要求版本0.5.3以上。
 
-数据来源：安居客
+数据来源：安居客、链家
 
 ## 导入realestate接口
 ```python
@@ -19,7 +19,7 @@ print(city_list)
 
 1. 获取城市最新房价信息
 ```python
-df = realestate.get_real_house_price('北京')
+df, msg = realestate.get_real_house_price('北京')
 df
 ```
 
@@ -62,3 +62,10 @@ draw_price(['成都', '杭州', '重庆', '武汉', '苏州', '西安', '天津'
 
 ![](https://raw.githubusercontent.com/wiki/PKUJohnson/OpenData/images/realestate.example2.png)
 
+3. 获取二手房价格数据
+```python
+df = realestate.get_esf_list_lianjia('北京', max_page_no = 3)
+df.head(10)
+```
+
+![](https://raw.githubusercontent.com/wiki/PKUJohnson/OpenData/images/realestate.get_esf_list_lianjia_beijing.png)
