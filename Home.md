@@ -97,6 +97,15 @@
 |get_dividend|获取分红信息|yahoo finance|无|
 |get_split|获取拆股信息|yahoo finance|无|
 
+### 私募基金数据
+
+|函数|作用|来源|备注|
+|------|------|------|------|
+|login|登录|私募排排网|需要在私募排排网注册|
+|load_data|加载数据|私募排排网|需要先调用login|
+|get_fund_list|获取基金信息列表|私募排排网|需要先调用login|
+|get_fund_nav|获取基金净值|私募排排网|需要先调用login|
+
 ## 另类数据
 
 ### 空气质量数据（aqi）
