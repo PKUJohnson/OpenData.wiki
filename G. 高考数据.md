@@ -27,6 +27,9 @@ df
 
 系统会返回：所在城市、毕业薪酬、男女比例、学校属性等字段
 
+![](https://raw.githubusercontent.com/wiki/PKUJohnson/OpenData/images/gaokao.get_school_baseinfo.png)
+
+
 3. 获取专业信息
 ```python
 df, msg = gaokao.get_school_major('北京大学')
