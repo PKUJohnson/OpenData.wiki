@@ -32,6 +32,8 @@
 |函数|作用|来源|备注|
 |------|------|------|------|
 |get_trade_rank|四大期货交易所的交易排名数据|中金所、上期所、大商所、郑商所|无|
+|get_quote|获取实时行情|新浪财经|因交易所要求，不支持股指期货和国债期货|
+|get_kline|获取K线数据|新浪财经|支持日线和分钟线|
 
 ### 汇率数据（fx）
 
@@ -127,6 +129,16 @@
 |get_his_hour|获取小时线|cryptocompare|无|
 |get_his_day|获取日线|cryptocompare|无|
 
+### 高考录取分数数据（gaokao）
+
+|函数|作用|来源|备注|
+|------|------|------|------|
+|get_school_list|模糊查询学校列表|quantOS|无|
+|get_school_baseinfo|获取学校基本信息|quantOS|无|
+|get_school_major|获取学校专业信息|quantOS|无|
+|get_school_score|获取学校录取分数信息|quantOS|无|
+|get_batch_score|获取各省录取分数信息|quantOS|无|
+
 ### 院线票房数据（movie）
 
 |函数|作用|来源|备注|
@@ -142,6 +154,8 @@
 |函数|作用|来源|备注|
 |------|------|------|------|
 |get_real_house_price|获取城市最新房价信息|安居客|无|
+|get_esf_list_lianjia|获取二手房价格数据（按城市）|链家网|无|
+|get_esf_list_by_distinct_lianjia|获取二手房价格数据（按区域）|链家网|无|
 
 ### 黑色商品现货数据（spot）
 
