@@ -1,6 +1,59 @@
-OpenDataTools通过aqi接口，支持对城市空气质量数据的获取，要求版本0.3.5以上。
+OpenDataTools通过aqi接口，支持对城市空气质量数据的获取，要求版本0.9.3以上。
 
-数据来源：环保部网站
+数据来源：aqistudy.cn，环保部网站(已限流，无法正常使用)
+
+# 备注：由于环保部网站已设置限流，无法正常使用，原有aqi接口失效，请使用aqi2接口
+
+## 导入aqi接口
+```python
+from opendatatools import aqi
+```
+
+## 详细接口
+1. 获取某个时点，所有城市的aqi数据
+```python
+df, msg = aqi2.get_aqi_map("HOUR", "2019-07-22 08:00:00")
+df.head(20)
+```
+
+2. 获取某日的aqi（所有城市）
+```python
+df, msg = aqi2.get_aqi_map("HOUR", "2019-07-21")
+df.head(20)
+```
+
+3. 获取城市列表
+```python
+citylist = aqi2.get_city_list()
+print(citylist)
+```
+
+4. 获取单个城市某日的AQI数据（小时级别）
+```python
+df, msg = aqi2.get_daily_hour_aqi(city, "2019-07-22")
+df.head(20)
+```
+
+5. 获取单个城市某段时间的AQI数据（日级别）
+```python
+df, msg = aqi2.get_hist_daily_aqi(city, "2019-07-01", "2019-07-22")
+df.head(20)
+```
+
+6. 一个小小的例子
+```python
+# 几个重点城市的数据
+for city in ["北京", "上海", "三亚", "深圳"]:
+    print(city)
+    df, msg = aqi2.get_hist_daily_aqi(city, "2019-07-01", "2019-07-22")
+    print(df)
+
+    df, msg = aqi2.get_daily_hour_aqi(city, "2019-07-22")
+    print(df)
+```
+
+
+# 以下内容是老接口，无法正常使用
 
 ## 导入aqi接口
 ```python
