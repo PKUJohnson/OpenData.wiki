@@ -4,9 +4,9 @@ OpenDataTools通过aqi接口，支持对城市空气质量数据的获取，要�
 
 # 备注：由于环保部网站已设置限流，无法正常使用，原有aqi接口失效，请使用aqi2接口
 
-## 导入aqi接口
+## 导入aqi2接口
 ```python
-from opendatatools import aqi
+from opendatatools import aqi2
 ```
 
 ## 详细接口
